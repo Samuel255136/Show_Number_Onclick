@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus Jakarta Sans:ital,wght@0,200..800');
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+     margin: 0;
+    /* text-align: center; */
+}
+
+.container{
+    /* display: flex; */
+    align-items: center;
+}
+
+.text{
+   text-align: center;
+   /* display: flex; */
+   align-items: center;
+}
+
+.keys{
+    display: flex;
+    align-items: center;
+    display: inline;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) ;
+}
+
+h2{
+    font-family: Plus Jakarta Sans;
+    font-weight: 400px;
+    font-size: 30px;
+    color: rgb(16, 3, 77);
+    align-items: center;
+    justify-content: center;
+}
+
+button{
+    background-color: rgb(16, 3, 77);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+    height: 60px;
+    width: 60px;
+    font-family: Plus Jakarta Sans;
+    font-size: 30px;
+}
+
+button:hover{
+    background-color: rgba(17, 3, 77, 0.411);
+    cursor: pointer;
+    color: rgb(16, 3, 77);
+}
+
+#displayoutput{
+    background-color: rgb(7, 1, 32);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+    height: 60px;
+    width: 360px;
+    font-family: Plus Jakarta Sans;
+    display: flex;
+    align-items: center;
+    /* text-align: center; */
+    font-size: 40px;
+    justify-content: center;
+}
